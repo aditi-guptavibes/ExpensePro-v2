@@ -104,3 +104,8 @@ To develop a practical personal finance management application that demonstrates
 ## 👩‍💻 Author
 
 Developed as a personal web development project.
+## 📸 Screenshots
+
+### Dashboard
+
+![ExpensePro Dashboard](screenshots/dashboard.png)
