@@ -80,13 +80,15 @@ http://127.0.0.1:5000
 
 ## 📂 Project Structure
 
-```text
 ExpensePro/
 │
 ├── app.py
-├── expenses.db
 ├── requirements.txt
 ├── README.md
+├── .gitignore
+│
+├── screenshots/
+│   └── dashboard.png
 │
 ├── templates/
 │   ├── index.html
@@ -95,8 +97,6 @@ ExpensePro/
 │
 └── static/
     └── style.css
-```
-
 ## 🎯 Project Objective
 
 To develop a practical personal finance management application that demonstrates Python programming, database management, web development, CRUD operations, and data visualization.
