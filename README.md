@@ -107,5 +107,7 @@ Developed as a personal web development project.
 ## 📸 Screenshots
 
 ### Dashboard
-
 ![ExpensePro Dashboard](screenshots/dashboard.png)
+
+### Transactions
+![ExpensePro Transactions](screenshots/transactions.png)
